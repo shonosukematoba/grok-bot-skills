@@ -37,6 +37,23 @@ These are the skills that came out of that work and are not tied to our product.
 | [deeper-prompt](skills/writing/deeper-prompt/SKILL.md) | Before starting, ask what a top professional would do, then rewrite the request at that depth. |
 | [plain-english-pitch-copy](skills/writing/plain-english-pitch-copy/SKILL.md) | Make English pitch copy plain and native-sounding, with no jargon or AI tells. |
 
+## Routines
+
+Routines are prompts that run on a schedule or an event. These are templates: replace the `<placeholders>` with your own tools, times and channels. Each one says what it does, when it runs, the prompt, and its guardrails. All of them stay quiet when nothing changed and stop at drafts for anything that sends or posts.
+
+| Routine | What it does |
+|---|---|
+| [morning-briefing](routines/morning-briefing.md) | Each morning, only what changed and what needs a decision today. |
+| [weekly-usage-reminder](routines/weekly-usage-reminder.md) | Remaining weekly usage and time to reset, a few times before the reset. |
+| [ci-watch](routines/ci-watch.md) | Speak up only when a CI run or deploy fails or gets stuck. |
+| [docs-sync-on-merged-pr](routines/docs-sync-on-merged-pr.md) | After each merged PR, update the architecture doc sections that PR changed. |
+| [x-weekly-plan](routines/x-weekly-plan.md) | Rank last week's X posts and draft this week's ideas. Never posts. |
+| [sender-email-watch](routines/sender-email-watch.md) | One line when a new email arrives from a sender you care about. |
+| [bookmarks-to-database](routines/bookmarks-to-database.md) | New bookmarks in chosen folders become rows in a research database. |
+| [skills-backup](routines/skills-backup.md) | Weekly versioned backup of skills to a private repo, with a secret scan. |
+
+To use one, paste the prompt into your bot's routine setup and set the trigger.
+
 ## Install
 
 Copy a skill folder into your agent's skills directory, e.g. `cp -r skills/engineering/pr-added-path-overlap <your-skills-dir>/`. On Grok Bot you can also paste a `SKILL.md` into a chat and ask the bot to save it as a skill.
